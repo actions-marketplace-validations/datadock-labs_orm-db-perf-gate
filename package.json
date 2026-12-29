@@ -1,0 +1,55 @@
+{
+  "name": "@datadock-labs/orm-db-perf-gate",
+  "version": "1.0.0",
+  "description": "Offline multi-ORM N+1 query, missing FK index, unbounded query, transaction & connection-pool CI gate. Zero deps, zero egress.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DataDock Labs",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "orm-db-perf-gate": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "orm",
+    "n-plus-one",
+    "prisma",
+    "typeorm",
+    "drizzle",
+    "sequelize",
+    "hibernate",
+    "jpa",
+    "ef-core",
+    "sqlalchemy",
+    "django",
+    "database-performance",
+    "sarif",
+    "github-action",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datadock-labs/orm-db-perf-gate.git"
+  },
+  "homepage": "https://datadock-labs.github.io/",
+  "bugs": {
+    "url": "https://datadock-labs.github.io/support.html"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
